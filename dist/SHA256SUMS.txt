@@ -1,0 +1,2 @@
+aa9e36c9c02eac5bd6b59acdd5e553fb3c58486ce2d6e3e3482a9f2e9aa552bb  Skorpio-USB-Bridge-1.1-Public-Setup.exe
+f8e5624d212811a893712877d813cc1fd00f9a1d860da634b4fe008024b2c732  Skorpio-USB-Bridge-1.1-Public-Portable.zip

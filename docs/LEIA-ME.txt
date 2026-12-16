@@ -1,0 +1,10 @@
+SKORPIO USB BRIDGE 1.1 PUBLIC EDITION
+
+Download Android SDK Platform-Tools directly from Google:
+https://developer.android.com/tools/releases/platform-tools
+
+Extract the full ZIP. Open SkorpioUSBBridge.exe and select adb.exe from the official folder when prompted. Connect one authorized USB debugging device. Open Scan Demo on the handheld, wait for USB connected and scan into Notepad.
+
+USB debugging gives the authorized host access to the device: use only trusted computers. Pause before password or terminal entry. Enter starts disabled. The software is unsigned and relies on firmware diagnostic logs. The MIT license covers the Bridge only. See the repository README and test plan.
+
+Português: baixe o Platform-Tools oficial, extraia o ZIP e selecione adb.exe quando solicitado. Conecte o coletor com depuração USB autorizada. Clique no campo do Bloco de Notas e teste antes de usar no ERP.

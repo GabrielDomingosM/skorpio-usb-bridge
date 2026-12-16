@@ -1,0 +1,7 @@
+/Portable/
+/dist/
+*.exe
+*.dll
+*.zip
+platform-tools/
+*.log
